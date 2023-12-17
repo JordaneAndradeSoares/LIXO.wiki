@@ -1,4 +1,4 @@
-1. **Bubble Sort (Ordenação Bolha):**
+1. [**Bubble Sort (Ordenação Bolha):**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/bolha%205.c)
    - **Princípio:** Compara elementos adjacentes e os troca se estiverem na ordem errada, repetindo esse processo até que nenhum elemento precise ser trocado.
    - **Pior Caso:** O(n^2) - ocorre quando o array está completamente desordenado, exigindo trocas em cada passagem.
    - **Melhor Caso:** O(n) - ocorre quando o array já está ordenado, mas ainda assim, o algoritmo precisa percorrer o array para confirmar que está ordenado.
