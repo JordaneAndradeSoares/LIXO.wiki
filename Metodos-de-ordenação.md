@@ -6,7 +6,7 @@
    - **Estabilidade:** Estável - a ordem relativa de elementos iguais é preservada.
    - **Quando usar:** Geralmente não é recomendado para conjuntos de dados grandes devido à sua complexidade quadrática. Pode ser útil em casos simples ou quando é necessário um algoritmo simples de implementar.
 
-2. **Insertion Sort (Ordenação por Inserção):**
+2. [**Insertion Sort (Ordenação por Inserção):**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/insercao.c)
    - **Princípio:** Constrói gradualmente uma sequência ordenada, inserindo cada elemento na posição correta em relação aos elementos já ordenados.
    - **Pior Caso:** O(n^2) - ocorre quando o array está completamente desordenado.
    - **Melhor Caso:** O(n) - ocorre quando o array já está quase totalmente ordenado.
@@ -14,7 +14,7 @@
    - **Estabilidade:** Estável.
    - **Quando usar:** Eficiente para conjuntos de dados pequenos ou quase ordenados. Pode ser útil em situações onde os dados são inseridos continuamente.
 
-3. **Selection Sort (Ordenação por Seleção):**
+3. [**Selection Sort (Ordenação por Seleção):**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/selecao.c)
    - **Princípio:** Itera sobre o array, selecionando o menor (ou maior) elemento e trocando-o com o primeiro elemento não ordenado.
    - **Pior Caso:** O(n^2) - ocorre independentemente do estado inicial do array.
    - **Melhor Caso:** O(n^2) - não há otimização significativa em relação ao pior caso.
@@ -22,7 +22,7 @@
    - **Estabilidade:** Não estável - a ordem relativa de elementos iguais pode ser alterada.
    - **Quando usar:** Semelhante ao Bubble Sort, não é eficiente para conjuntos de dados grandes. Pode ser útil em casos onde a troca de elementos é mais custosa do que a comparação.
 
-4. **Shell Sort:**
+4. [**Shell Sort:**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/shell.c)
    - **Princípio:** Variação do Insertion Sort que divide o array em gaps e ordena sub-arrays, reduzindo gradualmente os gaps até a ordenação final.
    - **Pior Caso:** Depende da sequência de gaps escolhida; geralmente O(n log n) ou pior.
    - **Melhor Caso:** O(n log n) - depende da escolha de uma boa sequência de gaps.
@@ -30,7 +30,7 @@
    - **Estabilidade:** Geralmente não estável, depende da implementação.
    - **Quando usar:** Melhora a eficiência do Insertion Sort, sendo útil em conjuntos de dados moderadamente grandes. Pode ser uma escolha intermediária entre algoritmos de complexidade quadrática e logarítmica.
 
-5. **Quicksort:**
+5. [**Quicksort:**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/quick.c)
    - **Princípio:** Utiliza a estratégia de divisão e conquista, escolhendo um pivô e rearranjando os elementos em relação a esse pivô.
    - **Pior Caso:** O(n^2) - ocorre quando a escolha do pivô é inadequada, levando a partições desequilibradas.
    - **Melhor Caso:** O(n log n) - ocorre quando o pivô divide o array aproximadamente ao meio.
@@ -39,7 +39,7 @@
    - **Quando usar:** É um algoritmo eficiente para conjuntos de dados grandes. A escolha do pivô é crucial; implementações otimizadas e escolha inteligente do pivô (como o pivô de mediana) podem melhorar o desempenho. É frequentemente usado em aplicações gerais.
 
 
-6. **Heap Sort:**
+6. [**Heap Sort:**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/heap.c)
    - **Princípio:** Utiliza uma estrutura de heap para organizar os elementos do array, repetidamente extrai o máximo (ou mínimo) do heap para ordenar.
    - **Pior Caso:** O(n log n) - o desempenho é eficiente em todos os casos.
    - **Melhor Caso:** O(n log n) - o desempenho é eficiente em todos os casos.
