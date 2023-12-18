@@ -1,7 +1,7 @@
 1. [**Bubble Sort (Ordenação Bolha):**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/bolha.c)
    - **Princípio:** Compara elementos adjacentes e os troca se estiverem na ordem errada, repetindo esse processo até que nenhum elemento precise ser trocado. Usa um for dentro de um while.
    - **Pior Caso:** O(n^2) - ocorre quando o array está completamente desordenado, exigindo trocas em cada passagem.
-   - **Melhor Caso:** O(n) - ocorre quando o array já está ordenado, mas ainda assim, o algoritmo precisa percorrer o array para confirmar que está ordenado.
+   - **Melhor Caso:** O(n^2) - ocorre quando o array já está ordenado, mas ainda assim, o algoritmo precisa percorrer o array para confirmar que está ordenado.
    - **Caso Médio:** O(n^2) - em média, o desempenho é quadrático.
    - **Estabilidade:** Estável - a ordem relativa de elementos iguais é preservada.
    - **Quando usar:** Geralmente não é recomendado para conjuntos de dados grandes devido à sua complexidade quadrática. Pode ser útil em casos simples ou quando é necessário um algoritmo simples de implementar.
@@ -19,7 +19,7 @@
    - **Pior Caso:** O(n^2) - ocorre independentemente do estado inicial do array.
    - **Melhor Caso:** O(n^2) - não há otimização significativa em relação ao pior caso.
    - **Caso Médio:** O(n^2) - em média, o desempenho é quadrático.
-   - **Estabilidade:** Não estável - a ordem relativa de elementos iguais pode ser alterada.
+   - **Estabilidade:** Não estável ou estável - depende da implementação.
    - **Quando usar:** Semelhante ao Bubble Sort, não é eficiente para conjuntos de dados grandes. Pode ser útil em casos onde a troca de elementos é mais custosa do que a comparação.
 
 4. [**Shell Sort:**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/shell.c)
@@ -27,7 +27,7 @@
    - **Pior Caso:** Depende da sequência de gaps escolhida; geralmente O(n log n) ou pior.
    - **Melhor Caso:** O(n log n) - depende da escolha de uma boa sequência de gaps.
    - **Caso Médio:** Depende da sequência de gaps escolhida; geralmente O(n log n) ou pior.
-   - **Estabilidade:** Geralmente não estável, depende da implementação.
+   - **Estabilidade:** Não estável.
    - **Quando usar:** Melhora a eficiência do Insertion Sort, sendo útil em conjuntos de dados moderadamente grandes. Pode ser uma escolha intermediária entre algoritmos de complexidade quadrática e logarítmica.
 
 5. [**Quicksort:**](https://github.com/JordaneAndradeSoares/LIXO/blob/main/quick.c)
